@@ -8,7 +8,7 @@ window.WADA_CONFIG = {
     instagram: "wada_universe",     // main Instagram handle (without @)
     instagramSecond: "wada_gaddisa", // second Instagram handle (without @), or "" to hide
     email: "",                       // example: "hello@wadauniverse.com" — used for orders and enquiries
-    whatsapp: "",                    // number in international format, digits only, example: "251912345678"
+    whatsapp: "251986171594",        // number in international format, digits only
   },
 
   shop: {
