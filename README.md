@@ -7,7 +7,7 @@ The site has two pages:
 
 | File | What it is |
 | --- | --- |
-| `index.html` | **Welcome page** — pure black screen with one large white serif word, "Welcome". Click anywhere or press Enter to enter the store. |
+| `index.html` | **Welcome page** — a black cosmic field with the large white serif words "Wada Universe". Click anywhere or press Enter to enter the store. |
 | `store.html` | **The storefront** — home, shop with filters, looks, product pages (with video), bag, checkout, order request, concept, client care. |
 
 Both are plain HTML/CSS/JS. There is no build step and no framework.
@@ -173,20 +173,22 @@ Music from the reels was removed on purpose (licensing); all videos are silent.
 
 `index.html` + `css/intro.css` + `js/intro.js`.
 
-The welcome page is deliberately minimal: a pure black screen with one large
-white serif word — **Welcome** — set in Cormorant Garamond, a small letterspaced
+The welcome page is deliberately minimal: a pure black cosmic field with the
+large white serif words — **Wada Universe** — set in Cormorant Garamond, a small letterspaced
 `WADA UNIVERSE` wordmark at the top, a thin hairline that opens on hover, the
 tagline "Where tradition meets creativity", and a quiet "Click to enter" cue at
 the bottom.
 
 Details that keep it upscale rather than plain:
 
-- a barely-there pool of light behind the word and a fine monochrome film grain
-  over the black, so the background reads as deep black rather than flat `#000`;
+- a barely-there pool of light, tiny stars and fine monochrome film grain over
+  the black, so the background reads as a quiet universe rather than flat `#000`;
+- clicking the page releases a brief, refined particle splash before the store
+  transition;
 - the word arrives from a soft blur into sharp focus; the rule, tagline and cue
   fade in one after another;
 - the rule widens and the word's glow lifts on hover;
-- clicking **Welcome**, **"Click to enter"**, anywhere on the screen, or pressing
+- clicking **Wada Universe**, **"Click to enter"**, anywhere on the screen, or pressing
   Enter/Space dissolves the word into black and takes you to `store.html`;
 - `prefers-reduced-motion` shows the final frame instantly.
 
