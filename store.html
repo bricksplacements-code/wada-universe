@@ -84,10 +84,14 @@
     <!-- ===================== HOME ===================== -->
     <div id="home">
 
-      <section class="hero hero--film hero--portrait on-dark" aria-labelledby="heroTitle">
+      <section class="hero hero--film on-dark" aria-labelledby="heroTitle">
         <div class="hero__bg" aria-hidden="true">
-          <img class="hero__image" src="assets/img/hero-header.jpg"
-               alt="" fetchpriority="high" decoding="async">
+          <!-- Trial hero film: handloom b-roll from "Farm to Fashion: Cotton in Ethiopia"
+               (One Ethiopia / Industree Foundation). Preview placeholder only — replace with
+               licensed or original landscape footage before launch. -->
+          <video class="hero__film" muted loop playsinline preload="metadata" poster="assets/img/hero-craft-poster.jpg" data-hero-video>
+            <source src="assets/video/hero-craft.mp4" type="video/mp4">
+          </video>
           <div class="hero__veil"></div>
         </div>
         <div class="container hero__overlay">
@@ -100,7 +104,7 @@
               <a class="link-u" href="#/concept">Our concept <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
             </div>
           </div>
-          <p class="hero__film-credit reveal" style="--d:.32s">Wada Universe<br>Made in Ethiopia</p>
+          <p class="hero__film-credit reveal" style="--d:.32s">Film: Farm to Fashion<br>One Ethiopia · Industree Foundation</p>
         </div>
       </section>
 
