@@ -2,3 +2,4 @@ _source/
 _shots/
 _screenshot_notes.md
 .DS_Store
+.vercel/
