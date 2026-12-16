@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0b1912"/>
+  <circle cx="32" cy="13" r="2.2" fill="#d0b06c"/>
+  <circle cx="43.5" cy="16.2" r="2.2" fill="#d0b06c"/>
+  <circle cx="52.4" cy="23.6" r="2.2" fill="#d0b06c"/>
+  <circle cx="20.5" cy="16.2" r="2.2" fill="#d0b06c"/>
+  <circle cx="11.6" cy="23.6" r="2.2" fill="#d0b06c"/>
+  <text x="32" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#f4f0e8">W</text>
+</svg>

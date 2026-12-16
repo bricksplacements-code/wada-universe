@@ -1,0 +1,207 @@
+/* WADA UNIVERSE — welcome screen: pure black, one white word */
+
+body.intro {
+  height: 100svh;
+  overflow: hidden;
+  background: #050505;
+  color: #f6f3ec;
+  cursor: pointer;
+}
+
+/* A barely-there pool of light so the black has depth, never flat */
+.intro__glow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 58% 46% at 50% 46%, rgba(255, 255, 255, .055) 0%, rgba(255, 255, 255, .018) 44%, transparent 72%);
+  animation: glow-breathe 11s ease-in-out infinite alternate;
+}
+@keyframes glow-breathe {
+  from { opacity: .72; transform: scale(.97); }
+  to { opacity: 1; transform: scale(1.03); }
+}
+
+/* Fine monochrome grain, like a printed invitation */
+.intro__grain {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: .05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+.intro__content {
+  position: relative;
+  z-index: 2;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  justify-items: center;
+  align-items: center;
+  text-align: center;
+  padding: calc(34px + env(safe-area-inset-top)) var(--gutter) calc(34px + env(safe-area-inset-bottom));
+}
+
+.intro__brand {
+  font-family: var(--f-sans);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: .52em;
+  padding-left: .52em;
+  text-transform: uppercase;
+  color: rgba(246, 243, 236, .62);
+  animation: fade-in 1.8s ease-out .15s both;
+}
+
+.intro__center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.intro__title {
+  font-family: var(--f-serif);
+  font-weight: 300;
+  font-size: clamp(5rem, 18.5vw, 20rem);
+  line-height: .86;
+  letter-spacing: .005em;
+  margin: 0;
+  font-feature-settings: "liga" 1, "kern" 1;
+  animation: word-in 2.4s var(--ease) .3s both;
+}
+
+.intro__enter {
+  display: inline-block;
+  color: #f7f4ee;
+  white-space: nowrap;
+  text-shadow: 0 0 70px rgba(255, 255, 255, .16);
+  transition: text-shadow .9s ease;
+}
+.intro__enter:hover,
+.intro__enter:focus-visible {
+  text-shadow: 0 0 90px rgba(255, 255, 255, .34);
+}
+.intro__enter:focus-visible {
+  outline: 1px solid rgba(246, 243, 236, .5);
+  outline-offset: 14px;
+}
+
+/* Hairline that opens on hover, like a door easing ajar */
+.intro__rule {
+  display: block;
+  height: 1px;
+  width: 58px;
+  margin-top: clamp(22px, 4.2vh, 44px);
+  background: rgba(246, 243, 236, .55);
+  animation: rule-in 1.8s var(--ease) .95s both, rule-widen 1.1s var(--ease) 1.5s forwards;
+}
+.intro__center:hover .intro__rule { background: rgba(246, 243, 236, .9); }
+
+.intro__tagline {
+  margin-top: clamp(16px, 2.6vh, 26px);
+  font-family: var(--f-sans);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: .46em;
+  padding-left: .46em;
+  text-transform: uppercase;
+  color: rgba(246, 243, 236, .58);
+  animation: fade-up 1.8s var(--ease) 1.15s both;
+}
+
+.intro__cta {
+  font-family: var(--f-sans);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: .4em;
+  padding-left: .4em;
+  text-transform: uppercase;
+  color: rgba(246, 243, 236, .74);
+  animation: fade-up 1.8s var(--ease) 1.45s both;
+}
+.intro__cta span {
+  display: inline-block;
+  padding-bottom: 12px;
+  background: linear-gradient(currentColor, currentColor) no-repeat 50% 100% / 22px 1px;
+  animation: cta-line 3.4s ease-in-out infinite alternate;
+}
+@keyframes cta-line {
+  from { background-size: 16px 1px; opacity: .62; }
+  to { background-size: 46px 1px; opacity: 1; }
+}
+
+@keyframes word-in {
+  from { opacity: 0; filter: blur(16px); transform: scale(.975); letter-spacing: .06em; }
+  to { opacity: 1; filter: blur(0); transform: none; letter-spacing: .005em; }
+}
+@keyframes rule-in {
+  from { opacity: 0; transform: scaleX(.2); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rule-widen {
+  from { width: 58px; }
+  to { width: 84px; }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Leaving: the word dissolves upward into black before the store appears */
+body.is-leaving { cursor: default; }
+body.is-leaving .intro__center {
+  opacity: 0;
+  transform: translateY(-18px) scale(1.02);
+  filter: blur(9px);
+  transition: opacity .62s ease, transform .78s var(--ease), filter .62s ease;
+}
+body.is-leaving .intro__brand,
+body.is-leaving .intro__cta {
+  opacity: 0;
+  transition: opacity .45s ease;
+}
+
+@media (max-width: 640px) {
+  .intro__content {
+    padding: calc(30px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom));
+  }
+  .intro__brand { font-size: 10px; letter-spacing: .44em; padding-left: .44em; }
+  .intro__title { font-size: clamp(4.3rem, 20vw, 6rem); }
+  .intro__tagline { font-size: 9px; letter-spacing: .36em; padding-left: .36em; }
+  .intro__cta { font-size: 9.5px; letter-spacing: .34em; padding-left: .34em; }
+}
+
+/* Short landscape windows: keep everything on one calm screen */
+@media (max-height: 540px) {
+  .intro__content {
+    padding-top: calc(20px + env(safe-area-inset-top));
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+  .intro__title { font-size: min(18.5vw, 38vh); }
+  .intro__rule { margin-top: 14px; }
+  .intro__tagline { margin-top: 10px; }
+  .intro__cta span { padding-bottom: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro__glow,
+  .intro__brand,
+  .intro__title,
+  .intro__rule,
+  .intro__tagline,
+  .intro__cta,
+  .intro__cta span { animation: none !important; }
+  .intro__rule { width: 84px; opacity: 1; transform: none; }
+  body.is-leaving .intro__center { transition-duration: .01s; }
+  body.is-leaving .intro__brand,
+  body.is-leaving .intro__cta { transition-duration: .01s; }
+}

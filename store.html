@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>WADA UNIVERSE — Ethiopian Beaded Fashion</title>
+  <meta name="description" content="Wada Universe is an Ethiopian fashion brand where tradition meets creativity. Beaded tops, dresses and accessories made in Ethiopia.">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta property="og:title" content="WADA UNIVERSE — Where tradition meets creativity">
+  <meta property="og:description" content="Beaded fashion made in Ethiopia. Explore the Wada Universe collection.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/store.css">
+</head>
+<body class="store">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="m13.2 6.2 6 5.8-6 5.8"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5"/><path d="m10.8 6.2-6 5.8 6 5.8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12"/><path d="m18 6-12 12"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.2v13.6"/><path d="M5.2 12h13.6"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.2 12h13.6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.4v13.2a1 1 0 0 0 1.54.84l10.1-6.6a1 1 0 0 0 0-1.68L9.54 4.56A1 1 0 0 0 8 5.4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="3.6" height="14" rx="1.1" fill="currentColor" stroke="none"/><rect x="13.9" y="5" width="3.6" height="14" rx="1.1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.6 8.4h12.8l1 12.2H4.6l1-12.2Z"/><path d="M9 8.4V7a3 3 0 0 1 6 0v1.4"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.6 4.4 4.4L19 7.4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M12 21c0-7 2.5-13 9-16-1 8-4 13.5-9 16Z"/><path d="M12 21c0-4.5-1.6-8.4-5.5-10.4.6 5.2 2.5 8.8 5.5 10.4Z"/></symbol>
+  </svg>
+
+  <div class="announcement" role="region" aria-label="Announcement">
+    <p class="announcement__text">Where tradition meets creativity · Beaded fashion made in Ethiopia</p>
+  </div>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <nav class="site-nav" aria-label="Primary">
+        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu" data-action="toggle-menu">
+          <span></span><span></span>
+        </button>
+        <ul class="site-nav__list">
+          <li><a href="#/shop" data-nav="shop">Shop</a></li>
+          <li><a href="#/looks" data-nav="looks">Looks</a></li>
+          <li><a href="#/shop/men" data-nav="men">Menswear</a></li>
+          <li><a href="#/concept" data-nav="concept">Concept</a></li>
+        </ul>
+      </nav>
+
+      <a class="logo" href="#/" aria-label="Wada Universe — home">
+        <span class="logo__wada">Wada</span><span class="logo__universe">Universe</span>
+      </a>
+
+      <div class="site-header__actions">
+        <a class="icon-link" href="https://www.instagram.com/wada_universe/" target="_blank" rel="noopener" aria-label="Wada Universe on Instagram">
+          <svg><use href="#i-instagram"/></svg>
+        </a>
+        <button class="bag-link" type="button" data-action="open-bag">
+          <span>Bag</span><span class="bag-link__count" data-bag-count aria-label="items in bag">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu" hidden>
+    <ul>
+      <li><a href="#/shop">Shop</a></li>
+      <li><a href="#/looks">Looks</a></li>
+      <li><a href="#/shop/men">Menswear</a></li>
+      <li><a href="#/concept">Concept</a></li>
+      <li><a href="#/care">Client care</a></li>
+    </ul>
+    <a class="mobile-menu__ig" href="https://www.instagram.com/wada_universe/" target="_blank" rel="noopener">Instagram — @wada_universe</a>
+  </nav>
+
+  <main id="main">
+    <!-- ===================== HOME ===================== -->
+    <div id="home">
+
+      <section class="hero hero--film on-dark" aria-labelledby="heroTitle">
+        <div class="hero__bg" aria-hidden="true">
+          <!-- Trial hero film: handloom b-roll from "Farm to Fashion: Cotton in Ethiopia"
+               (One Ethiopia / Industree Foundation). Preview placeholder only — replace with
+               licensed or original landscape footage before launch. -->
+          <video class="hero__film" muted loop playsinline preload="metadata" poster="assets/img/hero-craft-poster.jpg" data-hero-video>
+            <source src="assets/video/hero-craft.mp4" type="video/mp4">
+          </video>
+          <div class="hero__veil"></div>
+        </div>
+        <div class="container hero__overlay">
+          <div class="hero__copy">
+            <p class="eyebrow reveal">Beaded fashion · Made in Ethiopia</p>
+            <h1 class="hero__title reveal" id="heroTitle" style="--d:.08s">A new universe <em>is taking shape.</em></h1>
+            <p class="lede reveal" style="--d:.16s">Where tradition meets creativity. Beadwork rooted in the culture of the Oromo people, reimagined as modern, wearable art.</p>
+            <div class="hero__actions reveal" style="--d:.24s">
+              <a class="btn" href="#/shop">Explore the collection</a>
+              <a class="link-u" href="#/concept">Our concept <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            </div>
+          </div>
+          <p class="hero__film-credit reveal" style="--d:.32s">Film: Farm to Fashion<br>One Ethiopia · Industree Foundation</p>
+        </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <div class="ticker__group">
+            <span>Where tradition meets creativity</span><i></i>
+            <span>Beads are more than decoration</span><i></i>
+            <span>Made in Ethiopia</span><i></i>
+            <span>Looks 01 — 04</span><i></i>
+          </div>
+          <div class="ticker__group">
+            <span>Where tradition meets creativity</span><i></i>
+            <span>Beads are more than decoration</span><i></i>
+            <span>Made in Ethiopia</span><i></i>
+            <span>Looks 01 — 04</span><i></i>
+          </div>
+        </div>
+      </div>
+
+      <section class="collection" id="collection" aria-labelledby="collectionTitle">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <p class="eyebrow reveal">The collection</p>
+              <h2 class="display reveal" id="collectionTitle" style="--d:.06s">Beaded, <em>from head to toe.</em></h2>
+            </div>
+            <a class="link-u reveal" style="--d:.12s" href="#/shop">View all pieces <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          </header>
+          <div class="product-grid" data-grid="home"></div>
+        </div>
+      </section>
+
+      <svg class="garland container" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20,6 C420,62 1020,62 1460,6"/>
+      </svg>
+
+      <section class="editorial editorial--bead on-dark" aria-labelledby="beadTitle">
+        <div class="editorial__grid">
+          <figure class="editorial__media reveal">
+            <img src="assets/img/look1-05-800.jpg" srcset="assets/img/look1-05-800.jpg 800w, assets/img/look1-05.jpg 1440w" sizes="(max-width: 960px) 100vw, 58vw" alt="Profile of a model wearing a red beaded fringe veil and silver bead chains draped over one arm" loading="lazy" decoding="async">
+          </figure>
+          <div class="editorial__body">
+            <p class="eyebrow reveal">The bead</p>
+            <h2 class="display reveal" id="beadTitle" style="--d:.06s">More than <em>decoration.</em></h2>
+            <blockquote class="quote reveal" style="--d:.12s">
+              <p>“In Oromo tradition, beads are more than decoration — they represent identity, social status, and personal expression through color and pattern.”</p>
+            </blockquote>
+            <p class="lede reveal" style="--d:.18s">Every strand in the collection carries that meaning into a modern wardrobe — as capes, veils, fringes and belts that move with you.</p>
+            <div class="reveal" style="--d:.24s">
+              <a class="btn" href="#/shop/accessories">Shop accessories</a>
+            </div>
+            <p class="credit reveal" style="--d:.3s">Photography @bkretouch</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="craft" aria-labelledby="craftTitle">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <p class="eyebrow reveal">The craft</p>
+              <h2 class="display reveal" id="craftTitle" style="--d:.06s">One language, <em>three gestures.</em></h2>
+            </div>
+          </header>
+          <div class="craft__grid">
+            <figure class="craft__item reveal">
+              <div class="craft__media"><img src="assets/img/look4-04-800.jpg" srcset="assets/img/look4-04-800.jpg 800w, assets/img/look4-04.jpg 1440w" sizes="(max-width: 860px) 100vw, 33vw" alt="Close view of layered silver bead strands draped across the back" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="craft__num">01</span>
+                <h3>Chain drapes</h3>
+                <p>Layered strands of silver beads, worn as a cape or gathered into sleeves.</p>
+              </figcaption>
+            </figure>
+            <figure class="craft__item reveal" style="--d:.1s">
+              <div class="craft__media"><img src="assets/img/look2-07-800.jpg" srcset="assets/img/look2-07-800.jpg 800w, assets/img/look2-07.jpg 1440w" sizes="(max-width: 860px) 100vw, 33vw" alt="Detail of black and white bead fringe falling over grey wide-leg trousers" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="craft__num">02</span>
+                <h3>Beaded fringe</h3>
+                <p>Panels of black-and-white beads that sway with every step.</p>
+              </figcaption>
+            </figure>
+            <figure class="craft__item reveal" style="--d:.2s">
+              <div class="craft__media"><img src="assets/img/look3-04-800.jpg" srcset="assets/img/look3-04-800.jpg 800w, assets/img/look3-04.jpg 1440w" sizes="(max-width: 860px) 100vw, 33vw" alt="Detail of a zigzag band of blue, green and white beads along a hem" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="craft__num">03</span>
+                <h3>Pattern &amp; colour</h3>
+                <p>Chevrons of blue, green and white beads traced along the hem.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="looks" aria-labelledby="looksTitle">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <p class="eyebrow reveal">Shop by look</p>
+              <h2 class="display reveal" id="looksTitle" style="--d:.06s">Four looks, <em>one universe.</em></h2>
+            </div>
+            <a class="link-u reveal" style="--d:.12s" href="#/looks">All looks <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          </header>
+          <div class="looks__grid" data-looks></div>
+        </div>
+      </section>
+
+      <section class="editorial editorial--gown on-dark" aria-labelledby="gownTitle">
+        <div class="editorial__grid editorial__grid--flip">
+          <figure class="editorial__media editorial__media--video reveal">
+            <video muted loop playsinline preload="metadata" poster="assets/img/gown-video-poster.jpg" data-autoplay-video>
+              <source src="assets/video/gown.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <div class="editorial__body">
+            <p class="eyebrow reveal">Ivory &amp; gold</p>
+            <h2 class="display reveal" id="gownTitle" style="--d:.06s">The Ivory <em>Chain Gown</em></h2>
+            <p class="lede reveal" style="--d:.12s">Fine pleats gathered at one shoulder, caught with a gold chain at the waist. A gown for ceremonies, photographed in a traditional thatched hall.</p>
+            <div class="reveal" style="--d:.18s">
+              <a class="btn" href="#/piece/ivory-chain-gown">Discover the gown</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="editorial editorial--men" aria-labelledby="menTitle">
+        <div class="container editorial__grid editorial__grid--men">
+          <div class="editorial__body">
+            <p class="eyebrow reveal">Menswear</p>
+            <h2 class="display reveal" id="menTitle" style="--d:.06s">Beads, <em>tailored.</em></h2>
+            <p class="lede reveal" style="--d:.12s">An indigo overshirt with strands of blue, green and white beads running down the placket and across the back.</p>
+            <div class="reveal" style="--d:.18s">
+              <a class="btn" href="#/piece/beaded-overshirt">Shop menswear</a>
+            </div>
+          </div>
+          <div class="men-media">
+            <figure class="men-media__main reveal">
+              <img src="assets/img/men-01-800.jpg" srcset="assets/img/men-01-800.jpg 800w, assets/img/men-01.jpg 1440w" sizes="(max-width: 960px) 100vw, 42vw" alt="Man wearing an indigo overshirt with bead strands down the front" loading="lazy" decoding="async">
+            </figure>
+            <figure class="men-media__accent reveal" style="--d:.12s">
+              <img src="assets/img/men-02-800.jpg" alt="Back view of the indigo overshirt with beadwork across the shoulder" loading="lazy" decoding="async">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="runway on-dark" aria-labelledby="runwayTitle">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <p class="eyebrow reveal">On the runway</p>
+              <h2 class="display reveal" id="runwayTitle" style="--d:.06s">Wada Universe, <em>live.</em></h2>
+            </div>
+            <div class="runway__nav reveal" style="--d:.12s">
+              <button class="round-btn" type="button" data-action="runway-prev" aria-label="Previous photo"><svg aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+              <button class="round-btn" type="button" data-action="runway-next" aria-label="Next photo"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </header>
+        </div>
+        <div class="runway__track container" data-runway tabindex="0" aria-label="Runway photos, scroll horizontally">
+          <figure class="runway__item"><img src="assets/img/runway-01-800.jpg" srcset="assets/img/runway-01-800.jpg 800w, assets/img/runway-01.jpg 1600w" sizes="(max-width: 760px) 82vw, 44vw" alt="Two models on the runway in red beaded looks" loading="lazy" decoding="async"><figcaption>Looks 01 &amp; 04 on the runway</figcaption></figure>
+          <figure class="runway__item"><img src="assets/img/runway-02-800.jpg" srcset="assets/img/runway-02-800.jpg 800w, assets/img/runway-02.jpg 1600w" sizes="(max-width: 760px) 82vw, 44vw" alt="Two models walking past a lit sign on the runway" loading="lazy" decoding="async"><figcaption>Fashion show finale</figcaption></figure>
+          <figure class="runway__item"><img src="assets/img/runway-03-800.jpg" srcset="assets/img/runway-03-800.jpg 800w, assets/img/runway-03.jpg 1600w" sizes="(max-width: 760px) 82vw, 44vw" alt="Model walking outdoors in a beaded bodice and black trousers" loading="lazy" decoding="async"><figcaption>Outdoor fashion show</figcaption></figure>
+          <figure class="runway__item"><img src="assets/img/runway-04-800.jpg" srcset="assets/img/runway-04-800.jpg 800w, assets/img/runway-04.jpg 1600w" sizes="(max-width: 760px) 82vw, 44vw" alt="Models together backstage in beaded looks" loading="lazy" decoding="async"><figcaption>Backstage</figcaption></figure>
+        </div>
+        <p class="runway__credit container reveal">A fashion show by @habeshabeeret and @mfalacademy · Models @vero_velvet, @beredu._.roba</p>
+      </section>
+
+      <section class="statement" aria-labelledby="statementTitle">
+        <div class="container container--narrow">
+          <svg class="statement__leaf reveal" aria-hidden="true"><use href="#i-leaf"/></svg>
+          <h2 class="statement__text reveal" id="statementTitle" style="--d:.06s">“Wada Universe” is an Ethiopian fashion brand where tradition meets creativity — beadwork inspired by the rich culture of the Oromo people, reinterpreted in a contemporary way.</h2>
+          <a class="link-u reveal" style="--d:.12s" href="#/concept">Read our story <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </section>
+
+      <section class="insta" aria-labelledby="instaTitle">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="eyebrow eyebrow--center reveal">Follow the journey</p>
+            <h2 class="display reveal" id="instaTitle" style="--d:.06s">@wada_universe</h2>
+          </header>
+          <div class="insta__grid" data-insta></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================== OTHER PAGES ===================== -->
+    <section class="page" id="page" hidden></section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <p class="site-footer__wordmark" aria-hidden="true">Wada Universe</p>
+      <div class="site-footer__grid">
+        <div class="site-footer__about">
+          <p class="site-footer__tagline">Where tradition meets creativity.</p>
+          <p class="site-footer__copy">Beaded fashion made in Ethiopia, inspired by the rich culture of the Oromo people.</p>
+          <div class="site-footer__social" data-social></div>
+        </div>
+        <nav class="site-footer__col" aria-label="Shop">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="#/shop">All pieces</a></li>
+            <li><a href="#/shop/women">Women</a></li>
+            <li><a href="#/shop/men">Men</a></li>
+            <li><a href="#/shop/accessories">Accessories</a></li>
+            <li><a href="#/looks">Looks</a></li>
+          </ul>
+        </nav>
+        <nav class="site-footer__col" aria-label="House">
+          <h3>House</h3>
+          <ul>
+            <li><a href="#/concept">Our concept</a></li>
+            <li><a href="#/care">Client care</a></li>
+            <li><a href="https://www.instagram.com/wada_universe/" target="_blank" rel="noopener">Instagram</a></li>
+            <li data-footer-contact></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Wada Universe. All rights reserved.</p>
+        <p>Photography @bkretouch</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping bag drawer -->
+  <div class="overlay" data-overlay hidden></div>
+  <aside class="bag" id="bag" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+    <header class="bag__head">
+      <h2 id="bagTitle">Your bag <span data-bag-count-inline></span></h2>
+      <button class="round-btn" type="button" data-action="close-bag" aria-label="Close bag"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+    <div class="bag__body" data-bag-body></div>
+  </aside>
+
+  <!-- Quick view -->
+  <div class="quick" id="quick" role="dialog" aria-modal="true" aria-label="Quick view" hidden></div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/store.js"></script>
+</body>
+</html>

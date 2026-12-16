@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Source originals and review screenshots are not part of the public site.
+Disallow: /_source/
+Disallow: /_shots/
