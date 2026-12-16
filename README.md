@@ -103,7 +103,7 @@ place is `submitCheckout()` in `js/store.js`; nothing else needs to change.
 ```
 assets/
   img/       web-ready photos (name.jpg at 1600w + name-800.jpg at 800w)
-  video/     hero-craft.mp4 (temporary hero example), hero-reel.mp4, gown.mp4
+  video/     hero-craft.mp4 (temporary hero example), hero-reel.mp4
   fonts/     Cormorant Garamond + Jost (self-hosted, no Google request at runtime)
   favicon.svg
 _source/
@@ -149,7 +149,7 @@ ffmpeg -y -i assets/video/my-clip.mp4 -frames:v 1 -q:v 3 assets/img/my-clip-post
 
 Source photos were pulled from the two Instagram accounts (metadata in
 `_source/instagram/posts.json`) and mapped to named web assets in
-`_source/build_assets.py`: looks `look1-xx`…`look4-xx`, `men-xx`, `gown-xx`,
+`_source/build_assets.py`: looks `look1-xx`…`look4-xx`, `men-xx`,
 `runway-xx`. Duplicate source files are skipped by checksum. The home pages
 reuse these assets via `js/catalog.js` and `js/store.js` (`INSTA_IMAGES`, hero
 markup in `store.html`).
@@ -159,8 +159,6 @@ markup in `store.html`).
 - `hero-reel.mp4` — from `@wada_universe` reel `Da2slqvNpRY`, trimmed to 7.6 s
   (white flash transition removed), audio stripped, re-encoded. Starts on the
   same frame as `hero-reel-poster.jpg`.
-- `gown.mp4` — from `@wada_gaddisa` (`DeZDc6YDZZa`), audio stripped and
-  re-encoded for the web; used as the film in the `Ivory Chain Gown` gallery.
 - `hero-craft.mp4` — an approximately 11-second silent loop assembled from
   handloom footage in *Farm to Fashion: Cotton in Ethiopia*, credited to One
   Ethiopia / Industree Foundation. This is an **unlicensed preview placeholder

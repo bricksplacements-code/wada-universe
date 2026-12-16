@@ -165,25 +165,6 @@ window.WADA_CATALOG = {
       featured: true,
     },
     {
-      slug: "ivory-chain-gown",
-      name: "Ivory Chain Gown",
-      category: "women",
-      look: null,
-      price: null,
-      images: ["gown-02", "gown-01", "gown-03", "gown-04", "gown-05"],
-      video: "gown",
-      alt: "Ivory pleated one-shoulder gown with a gold chain belt, worn in a traditional thatched hall",
-      description:
-        "A floor-length gown of fine ivory pleats, gathered at one shoulder and cinched with a gold chain belt.",
-      details: [
-        "Ivory pleated fabric",
-        "One-shoulder neckline",
-        "Gold chain belt",
-        "Made in Ethiopia",
-      ],
-      featured: true,
-    },
-    {
       slug: "beaded-hem-jean",
       name: "Beaded-Hem Wide-Leg Jean",
       category: "women",

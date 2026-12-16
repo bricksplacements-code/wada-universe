@@ -313,8 +313,7 @@ body.menu-open .bag-link__count.is-empty { background: rgba(244, 240, 232, .22);
 }
 
 /* ---------- Editorial (dark, split) ---------- */
-.editorial--bead,
-.editorial--gown { background: var(--c-forest); color: var(--c-ivory); }
+.editorial--bead { background: var(--c-forest); color: var(--c-ivory); }
 .editorial__grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);

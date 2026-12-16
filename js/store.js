@@ -12,7 +12,7 @@
   var saveData = navigator.connection && navigator.connection.saveData;
   var CARD_SIZES = "(max-width: 560px) 46vw, (max-width: 960px) 46vw, (max-width: 1180px) 30vw, 23vw";
   var CATEGORIES = { women: "Women", men: "Men", accessories: "Accessories" };
-  var INSTA_IMAGES = ["look3-01", "look1-05", "look2-04", "gown-03", "look4-04", "men-02"];
+  var INSTA_IMAGES = ["look3-01", "look1-05", "look2-04", "look4-04", "men-02"];
 
   /* ---------- small helpers ---------- */
 
