@@ -175,7 +175,7 @@ Music from the reels was removed on purpose (licensing); all videos are silent.
 
 The welcome page is deliberately minimal: a pure black cosmic field with the
 large white serif words — **WADA UNIVERSE** — set in Cormorant Garamond, a small letterspaced
-`WADA UNIVERSE` wordmark at the top, a thin hairline that opens on hover, the
+`Welcome` wordmark at the top, a thin hairline that opens on hover, the
 tagline "Where tradition meets creativity", and a quiet "Click to enter" cue at
 the bottom.
 
