@@ -84,18 +84,12 @@
     <!-- ===================== HOME ===================== -->
     <div id="home">
 
-      <section class="hero hero--film on-dark" aria-labelledby="heroTitle">
-        <div class="hero__bg" aria-hidden="true">
-          <!-- Trial hero film: handloom b-roll from "Farm to Fashion: Cotton in Ethiopia"
-               (One Ethiopia / Industree Foundation). Preview placeholder only — replace with
-               licensed or original landscape footage before launch. -->
-          <video class="hero__film" muted loop playsinline preload="metadata" poster="assets/img/hero-craft-poster.jpg" data-hero-video>
-            <source src="assets/video/hero-craft.mp4" type="video/mp4">
-          </video>
-          <div class="hero__veil"></div>
-        </div>
-        <div class="container hero__overlay">
-          <div class="hero__copy">
+      <section class="hero" aria-labelledby="heroTitle">
+        <svg class="hero__strand" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M-40,40 C420,300 1020,300 1480,40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-dasharray=".1 12"/>
+        </svg>
+        <div class="container hero__inner">
+          <div class="hero__text">
             <p class="eyebrow reveal">Beaded fashion · Made in Ethiopia</p>
             <h1 class="hero__title reveal" id="heroTitle" style="--d:.08s">A new universe <em>is taking shape.</em></h1>
             <p class="lede reveal" style="--d:.16s">Where tradition meets creativity. Beadwork rooted in the culture of the Oromo people, reimagined as modern, wearable art.</p>
@@ -104,7 +98,21 @@
               <a class="link-u" href="#/concept">Our concept <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
             </div>
           </div>
-          <p class="hero__film-credit reveal" style="--d:.32s">Film: Farm to Fashion<br>One Ethiopia · Industree Foundation</p>
+          <div class="hero__media reveal" style="--d:.1s">
+            <figure class="hero__video">
+              <video muted loop playsinline preload="metadata" poster="assets/img/hero-reel-poster.jpg" data-hero-video>
+                <source src="assets/video/hero-reel.mp4" type="video/mp4">
+              </video>
+              <button class="media-toggle" type="button" data-action="toggle-hero" aria-label="Pause film" aria-pressed="false">
+                <svg class="is-pause" aria-hidden="true"><use href="#i-pause"/></svg>
+                <svg class="is-play" aria-hidden="true"><use href="#i-play"/></svg>
+              </button>
+              <figcaption>Worn by @adonay_hailemichael · Styled by @fen_qa</figcaption>
+            </figure>
+            <figure class="hero__accent">
+              <img src="assets/img/look4-01-800.jpg" srcset="assets/img/look4-01-800.jpg 800w, assets/img/look4-01.jpg 1440w" sizes="300px" alt="Profile of a model in a red beaded headwrap with silver bead chains draped over one arm" loading="lazy" decoding="async">
+            </figure>
+          </div>
         </div>
       </section>
 

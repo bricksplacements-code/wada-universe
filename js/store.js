@@ -809,7 +809,18 @@
         });
       }, { threshold: 0.2 });
       observer.observe(video);
+      video.addEventListener("play", function () { syncHeroToggle(video); });
+      video.addEventListener("pause", function () { syncHeroToggle(video); });
     });
+  }
+
+  function syncHeroToggle(video) {
+    var button = document.querySelector('[data-action="toggle-hero"]');
+    if (!button || video !== document.querySelector("[data-hero-video]")) return;
+    var paused = video.paused;
+    button.classList.toggle("is-paused", paused);
+    button.setAttribute("aria-pressed", paused ? "true" : "false");
+    button.setAttribute("aria-label", paused ? "Play film" : "Pause film");
   }
 
   /* ---------- header state ---------- */
@@ -819,7 +830,7 @@
     if (!header) return;
     var scrolled = window.scrollY > 8;
     header.classList.toggle("is-scrolled", scrolled);
-    header.classList.toggle("is-over-hero", document.body.classList.contains("route-home") && !scrolled);
+    header.classList.remove("is-over-hero");
   }
 
   // Keeps the home hero exactly one viewport tall below the announcement bar.
@@ -871,10 +882,19 @@
       if (action && !target.closest("[data-stepper]")) {
         var name = action.dataset.action;
         if (name === "open-bag") { event.preventDefault(); openBag(); return; }
-        if (name === "close-bag") { closeBag(); return; }
-        if (name === "close-quick") { closeQuick(); return; }
-        if (name === "toggle-menu") { toggleMenu(); return; }
-        if (name === "checkout") { forwardNavigation = true; window.location.hash = "#/checkout"; return; }
+          if (name === "close-bag") { closeBag(); return; }
+          if (name === "close-quick") { closeQuick(); return; }
+          if (name === "toggle-menu") { toggleMenu(); return; }
+          if (name === "toggle-hero") {
+            var heroVideo = document.querySelector("[data-hero-video]");
+            if (heroVideo) {
+              if (heroVideo.paused) heroVideo.play().catch(function () {});
+              else heroVideo.pause();
+              syncHeroToggle(heroVideo);
+            }
+            return;
+          }
+          if (name === "checkout") { forwardNavigation = true; window.location.hash = "#/checkout"; return; }
         if (name === "runway-prev" || name === "runway-next") {
           var track = document.querySelector("[data-runway]");
           if (track) track.scrollBy({ left: (name === "runway-next" ? 1 : -1) * track.clientWidth * 0.8, behavior: reduceMotion ? "auto" : "smooth" });
