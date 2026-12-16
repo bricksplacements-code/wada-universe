@@ -9,6 +9,7 @@
   var ctx = canvas && canvas.getContext("2d");
   var stars = [];
   var particles = [];
+  var shootingStars = [];
   var width = 0;
   var height = 0;
   var pixelRatio = 1;
@@ -62,6 +63,31 @@
       ctx.beginPath();
       ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
       ctx.fill();
+    });
+    if (!reduceMotion && Math.random() < .006 && shootingStars.length < 2) {
+      shootingStars.push({
+        x: Math.random() * width * .8,
+        y: Math.random() * height * .38,
+        vx: Math.random() * 7 + 7,
+        vy: Math.random() * 3 + 2,
+        life: 1
+      });
+    }
+    shootingStars = shootingStars.filter(function (star) {
+      star.x += star.vx;
+      star.y += star.vy;
+      star.life -= .018;
+      var length = 70 * star.life;
+      var gradient = ctx.createLinearGradient(star.x, star.y, star.x - length, star.y - length * .35);
+      gradient.addColorStop(0, "rgba(246, 243, 236, " + Math.max(0, star.life) + ")");
+      gradient.addColorStop(1, "rgba(246, 243, 236, 0)");
+      ctx.strokeStyle = gradient;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(star.x, star.y);
+      ctx.lineTo(star.x - length, star.y - length * .35);
+      ctx.stroke();
+      return star.life > 0 && star.x < width + 100 && star.y < height + 100;
     });
     particles = particles.filter(function (particle) {
       particle.x += particle.vx;
