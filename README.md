@@ -103,7 +103,7 @@ place is `submitCheckout()` in `js/store.js`; nothing else needs to change.
 ```
 assets/
   img/       web-ready photos (name.jpg at 1600w + name-800.jpg at 800w)
-  video/     hero-craft.mp4 (temporary hero example), hero-reel.mp4, gown.mp4
+  video/     hero-craft.mp4 (archived example), hero-reel.mp4, gown.mp4
   fonts/     Cormorant Garamond + Jost (self-hosted, no Google request at runtime)
   favicon.svg
 _source/
@@ -140,9 +140,8 @@ ffmpeg -y -i assets/video/my-clip.mp4 -frames:v 1 -q:v 3 assets/img/my-clip-post
 - For a **product video**: add `video: "my-clip"` to that product in
   `js/catalog.js` (the poster must be `assets/img/my-clip-poster.jpg`; it
   becomes a thumbnail in the product gallery).
-- For the **home hero video**: replace the `<source>` and `poster` in the
-  `.hero--film` video in `store.html` (around line 92). The current
-  `hero-craft.mp4` is a temporary landscape example.
+- For the **home hero image**: replace `assets/img/hero-header.jpg` in the
+  `.hero__bg` block in `store.html` (around line 92).
 - For the **welcome page**: see §5.
 
 ### How the photos are organised
@@ -161,11 +160,13 @@ markup in `store.html`).
   same frame as `hero-reel-poster.jpg`.
 - `gown.mp4` — from `@wada_gaddisa` (`DeZDc6YDZZa`), audio stripped and
   re-encoded for the web; used as the film in the `Ivory Chain Gown` gallery.
-- `hero-craft.mp4` — an approximately 11-second silent loop assembled from
+- `hero-craft.mp4` — an approximately 11-second silent loop formerly assembled from
   handloom footage in *Farm to Fashion: Cotton in Ethiopia*, credited to One
   Ethiopia / Industree Foundation. This is an **unlicensed preview placeholder
-  only**. Replace it with Wada Universe footage or obtain written permission
-  before publishing or using it commercially.
+  retained in the repository for reference only; it is no longer used by the
+  home hero.
+- `hero-header.jpg` — the current Wada Universe storefront hero image supplied
+  by the brand.
 
 Music from the reels was removed on purpose (licensing); all videos are silent.
 
@@ -232,9 +233,6 @@ marketplace) and does not touch it.
 - Styling: `@fen_waqa`. Hero-reel garment worn by `@adonay_hailemichael`.
 - Runway show by `@habeshabeeret` and `@mfalacademy`.
 - Brand Instagram: `@wada_universe` (primary), `@wada_gaddisa` (second).
-- Hero preview source: One Ethiopia, *Farm to Fashion: Cotton in Ethiopia*;
-  Industree Foundation is credited in the source film. The preview clip is not
-  cleared for deployment.
 - Transactional email/SMS is not included. Orders rely on the customer pressing
   one of the send buttons; the confirmation page makes this the obvious next step.
 
