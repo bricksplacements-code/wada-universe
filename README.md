@@ -7,7 +7,7 @@ The site has two pages:
 
 | File | What it is |
 | --- | --- |
-| `index.html` | **Welcome page** — a black cosmic field with the large white serif words "Wada Universe". Click anywhere or press Enter to enter the store. |
+| `index.html` | **Welcome page** — a black cosmic field with the large white serif words "WADA UNIVERSE". Click anywhere or press Enter to enter the store. |
 | `store.html` | **The storefront** — home, shop with filters, looks, product pages (with video), bag, checkout, order request, concept, client care. |
 
 Both are plain HTML/CSS/JS. There is no build step and no framework.
@@ -174,7 +174,7 @@ Music from the reels was removed on purpose (licensing); all videos are silent.
 `index.html` + `css/intro.css` + `js/intro.js`.
 
 The welcome page is deliberately minimal: a pure black cosmic field with the
-large white serif words — **Wada Universe** — set in Cormorant Garamond, a small letterspaced
+large white serif words — **WADA UNIVERSE** — set in Cormorant Garamond, a small letterspaced
 `WADA UNIVERSE` wordmark at the top, a thin hairline that opens on hover, the
 tagline "Where tradition meets creativity", and a quiet "Click to enter" cue at
 the bottom.
@@ -188,7 +188,7 @@ Details that keep it upscale rather than plain:
 - the word arrives from a soft blur into sharp focus; the rule, tagline and cue
   fade in one after another;
 - the rule widens and the word's glow lifts on hover;
-- clicking **Wada Universe**, **"Click to enter"**, anywhere on the screen, or pressing
+- clicking **WADA UNIVERSE**, **"Click to enter"**, anywhere on the screen, or pressing
   Enter/Space dissolves the word into black and takes you to `store.html`;
 - `prefers-reduced-motion` shows the final frame instantly.
 
